@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>KILTIV - Official Website</title>
+
+  <meta name="description" content="Discover KILTIV, a brand rooted in agriculture and cultivation. Explore our approach to growing, our nursery and our connection to the land.">
+
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#F5F2E9">
+
+  <link rel="canonical" href="https://kiltiv.com/">
+
+  <!-- Open Graph SEO -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KILTIV">
+  <meta property="og:title" content="KILTIV - Official Website">
+  <meta property="og:description" content="Discover KILTIV, a brand rooted in agriculture and cultivation. Explore our approach to growing, our nursery and our connection to the land.">
+  <meta property="og:url" content="https://kiltiv.com/">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter SEO -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="KILTIV - Official Website">
+  <meta name="twitter:description" content="Discover KILTIV, a brand rooted in agriculture and cultivation.">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://kiltiv.com/#organization",
+        "name": "KILTIV",
+        "url": "https://kiltiv.com/",
+        "description": "Agriculture and cultivation."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://kiltiv.com/#website",
+        "name": "KILTIV - Official Website",
+        "url": "https://kiltiv.com/",
+        "publisher": {
+          "@id": "https://kiltiv.com/#organization"
+        },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://kiltiv.com/#webpage",
+        "url": "https://kiltiv.com/",
+        "name": "KILTIV - Official Website",
+        "description": "Discover KILTIV, a brand rooted in agriculture and cultivation. Explore our approach to growing, our nursery and our connection to the land.",
+        "isPartOf": {
+          "@id": "https://kiltiv.com/#website"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --background: #F5F2E9;
+      --surface: #EAE8DC;
+      --border: #D6D5C8;
+      --green: #354B35;
+      --green-light: #465441;
+      --text: #69705F;
+      --muted: #929483;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--background);
+      color: var(--green);
+      font-family: Arial, Helvetica, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding-left: 5%;
+      padding-right: 5%;
+    }
+
+    /* HEADER */
+
+    header {
+      position: relative;
+      z-index: 20;
+      background: var(--background);
+    }
+
+    .header-inner {
+      min-height: 86px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      color: var(--green);
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: -2px;
+      line-height: 1;
+    }
+
+    .menu-button {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      background: transparent;
+      border: 0;
+      color: var(--green);
+      cursor: pointer;
+      font-size: 12px;
+      letter-spacing: 1.3px;
+      font-weight: 600;
+      padding: 12px 0 12px 12px;
+    }
+
+    .menu-icon {
+      width: 25px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .menu-icon span {
+      display: block;
+      width: 25px;
+      height: 1.5px;
+      background: var(--green);
+      transition: transform .25s ease;
+    }
+
+    .menu-button[aria-expanded="true"] .menu-icon span:first-child {
+      transform: translateY(3.75px) rotate(45deg);
+    }
+
+    .menu-button[aria-expanded="true"] .menu-icon span:last-child {
+      transform: translateY(-3.75px) rotate(-45deg);
+    }
+
+    /* DROPDOWN MENU */
+
+    .menu-panel {
+      position: absolute;
+      top: 100%;
+      right: 5%;
+      width: 240px;
+      background: #F5F2E9;
+      border: 1px solid var(--border);
+      padding: 12px 24px;
+      box-shadow: 0 12px 30px rgba(53,75,53,.08);
+      display: none;
+    }
+
+    .menu-panel.open {
+      display: block;
+    }
+
+    .menu-panel a {
+      display: block;
+      padding: 17px 0;
+      font-size: 13px;
+      letter-spacing: 1.2px;
+      color: var(--green);
+      border-bottom: 1px solid var(--border);
+      transition: opacity .2s ease;
+    }
+
+    .menu-panel a:last-child {
+      border-bottom: 0;
+    }
+
+    .menu-panel a:hover {
+      opacity: .55;
+    }
+
+    /* INTRODUCTION */
+
+    .intro {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      padding-bottom: 25px;
+    }
+
+    .intro p:first-child {
+      color: var(--green-light);
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.6;
+    }
+
+    .intro p:last-child {
+      margin-top: 5px;
+      color: #78806A;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    /* HERO IMAGE PLACEHOLDER */
+
+    .hero-image {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--surface);
+      border: 1px dashed #D1D0C2;
+      border-radius: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* HERO CONTENT */
+
+    .hero-content {
+      padding-top: 27px;
+      padding-bottom: 32px;
+    }
+
+    h1 {
+      color: var(--green);
+      font-size: clamp(32px, 5vw, 49px);
+      line-height: 1.12;
+      font-weight: 600;
+      letter-spacing: -1.8px;
+    }
+
+    .hero-description {
+      color: var(--text);
+      font-size: 14px;
+      line-height: 1.7;
+      margin-top: 12px;
+    }
+
+    .discover {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 20px;
+      color: var(--green-light);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      padding: 5px 0;
+      border-bottom: 1px solid transparent;
+      transition: border-color .2s ease;
+    }
+
+    .discover:hover {
+      border-color: var(--green-light);
+    }
+
+    /* FOOTER */
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      padding-bottom: 26px;
+    }
+
+    .footer-logo {
+      display: inline-block;
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: -1.3px;
+      color: var(--green);
+    }
+
+    .footer-description {
+      margin-top: 7px;
+      font-size: 13px;
+      color: var(--text);
+    }
+
+    .copyright {
+      margin-top: 9px;
+      color: var(--text);
+      font-size: 11px;
+    }
+
+    /* ACCESSIBILITY */
+
+    :focus-visible {
+      outline: 2px solid var(--green);
+      outline-offset: 4px;
+    }
+
+    /* RESPONSIVE */
+
+    @media (min-width: 1000px) {
+      .container {
+        padding-left: 8%;
+        padding-right: 8%;
+      }
+
+      .header-inner {
+        min-height: 100px;
+      }
+
+      .intro {
+        padding-top: 30px;
+        padding-bottom: 30px;
+      }
+
+      .hero-image {
+        max-height: 620px;
+      }
+
+      .hero-content {
+        padding-top: 32px;
+        padding-bottom: 40px;
+      }
+
+      footer {
+        padding-top: 27px;
+        padding-bottom: 30px;
+      }
+
+      .menu-panel {
+        right: 8%;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .header-inner {
+        min-height: 75px;
+      }
+
+      .logo {
+        font-size: 30px;
+      }
+
+      .intro {
+        padding-top: 20px;
+        padding-bottom: 20px;
+      }
+
+      .hero-image {
+        aspect-ratio: 4 / 3;
+      }
+
+      .hero-content {
+        padding-top: 23px;
+        padding-bottom: 27px;
+      }
+
+      h1 {
+        font-size: 35px;
+      }
+
+      .menu-panel {
+        width: 90%;
+        right: 5%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-inner">
+
+      <a href="/" class="logo" aria-label="KILTIV homepage">
+        KILTIV
+      </a>
+
+      <button
+        class="menu-button"
+        id="menuButton"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menuPanel"
+        aria-label="Open navigation menu"
+      >
+        MENU
+        <span class="menu-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+    </div>
+
+    <!-- DROPDOWN -->
+    <nav
+      class="menu-panel"
+      id="menuPanel"
+      aria-label="Main navigation"
+      hidden
+    >
+      <a href="#about">ABOUT</a>
+      <a href="#nursery">NURSERY</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- INTRODUCTION -->
+    <section class="container intro">
+      <p>Grown with purpose. Rooted in the land.</p>
+      <p>A little closer to nature, every day.</p>
+    </section>
+
+    <!-- EMPTY IMAGE SPACE -->
+    <section class="container" aria-label="KILTIV hero image">
+      <div class="hero-image" aria-label="Photograph placeholder">
+        <!-- Add your own photograph here when ready. -->
+      </div>
+    </section>
+
+    <!-- HERO -->
+    <section class="container hero-content">
+      <h1>Naturally grown.</h1>
+
+      <p class="hero-description">
+        KILTIV — Agriculture and cultivation.
+      </p>
+
+      <a href="#about" class="discover">
+        DISCOVER MORE <span aria-hidden="true">↗</span>
+      </a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER: IMMEDIATELY AFTER DISCOVER MORE -->
+  <footer class="container" id="contact">
+
+    <a href="/" class="footer-logo" aria-label="KILTIV homepage">
+      KILTIV
+    </a>
+
+    <p class="footer-description">
+      Agriculture and cultivation
+    </p>
+
+    <p class="copyright">
+      © 2026 KILTIV
+    </p>
+
+  </footer>
+
+  <!-- MENU INTERACTION -->
+  <script>
+    const menuButton = document.getElementById("menuButton");
+    const menuPanel = document.getElementById("menuPanel");
+
+    function closeMenu() {
+      menuPanel.classList.remove("open");
+      menuPanel.hidden = true;
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.setAttribute("aria-label", "Open navigation menu");
+    }
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+
+      if (isOpen) {
+        closeMenu();
+      } else {
+        menuPanel.hidden = false;
+        menuPanel.classList.add("open");
+        menuButton.setAttribute("aria-expanded", "true");
+        menuButton.setAttribute("aria-label", "Close navigation menu");
+      }
+    });
+
+    menuPanel.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("click", event => {
+      if (
+        !menuButton.contains(event.target) &&
+        !menuPanel.contains(event.target)
+      ) {
+        closeMenu();
+      }
+    });
+
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") {
+        closeMenu();
+        menuButton.focus();
+      }
+    });
+  </script>
+
+</body>
+</html>
